@@ -28,7 +28,7 @@
     "chartjs-plugin-datalabels": "^2.2.0",
     "dotenv": "^17.4.2",
     "groq-sdk": "^1.2.1",
-    "node-cron": "^3.0.3",
+    "node-cron": "^4.5.0",
     "pg": "^8.21.0",
     "redis": "^6.0.0",
     "telegraf": "^4.16.3",
